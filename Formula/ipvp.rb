@@ -5,21 +5,21 @@ class Ipvp < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/fabriziosalmi/ipvp/releases/download/v0.11.0/ipvp-v0.11.0-darwin-arm64.tar.gz"
-      sha256 "f493b8da09703e5e3de6ea0a9336c43a0dfad6e5adbbb2078b66d21e876ab0cd"
+      url "https://github.com/fabriziosalmi/ipvp/releases/download/v0.12.0/ipvp-v0.12.0-darwin-arm64.tar.gz"
+      sha256 "3a120fd6956a2822b2fd0460f96ef3a8e7ccaa651577af38646175dcacfdef2f"
     else
-      url "https://github.com/fabriziosalmi/ipvp/releases/download/v0.11.0/ipvp-v0.11.0-darwin-amd64.tar.gz"
-      sha256 "ff5b9fd7dfa93d5ba7e608ccce98307eb354e290ecb0ab7783a32cee142e2965"
+      url "https://github.com/fabriziosalmi/ipvp/releases/download/v0.12.0/ipvp-v0.12.0-darwin-amd64.tar.gz"
+      sha256 "e3263df070576811d4eb880b7d3e5473f312a9a398ad5b8f59091ce64373d6ea"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/fabriziosalmi/ipvp/releases/download/v0.11.0/ipvp-v0.11.0-linux-arm64.tar.gz"
-      sha256 "af5883290d64fed8512641acffc4f1f4fe58cb5b0f1baa599554f7859bf65d4c"
+      url "https://github.com/fabriziosalmi/ipvp/releases/download/v0.12.0/ipvp-v0.12.0-linux-arm64.tar.gz"
+      sha256 "df7e67065aec2e816f2998de8df887d104ba0d48b13f59e3090ca55bb8847faa"
     else
-      url "https://github.com/fabriziosalmi/ipvp/releases/download/v0.11.0/ipvp-v0.11.0-linux-amd64.tar.gz"
-      sha256 "28e14a82183245341fddee0235a18b3b971ca70384476ad28510116d7af9a8f2"
+      url "https://github.com/fabriziosalmi/ipvp/releases/download/v0.12.0/ipvp-v0.12.0-linux-amd64.tar.gz"
+      sha256 "d6839ff93b3886b1c588d7b193055c2e10bde1f6a6ed1ff945163a3b4c6e6796"
     end
   end
 
